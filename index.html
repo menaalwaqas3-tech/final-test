@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Card Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- html2canvas -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <!-- jsPDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Left Side -->
+    <div class="left">
+
+        <div class="card" id="studentCard">
+
+            <h2>Student Card</h2>
+
+            <p><strong>Name :</strong> <span id="cardName"></span></p>
+
+            <p><strong>Roll No :</strong> <span id="cardRoll"></span></p>
+
+            <p><strong>Skills :</strong> <span id="cardSkills"></span></p>
+
+            <div class="btns">
+
+                <button class="save" onclick="saveCard()">
+                    💾 Save
+                </button>
+
+                <button class="download" onclick="downloadCard()">
+                    📄 Download PDF
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Right Side -->
+    <div class="right">
+
+        <form id="studentForm">
+
+            <h2>Student Form</h2>
+
+            <div class="input-group">
+
+                <label>Name</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter Name"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Roll No</label>
+
+                <input
+                    type="text"
+                    id="roll"
+                    placeholder="Enter Roll No"
+                    required>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Skills</label>
+
+                <input
+                    type="text"
+                    id="skills"
+                    placeholder="HTML, CSS, JavaScript"
+                    required>
+
+            </div>
+
+            <button class="generate" type="submit">
+
+                Generate Card
+
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
